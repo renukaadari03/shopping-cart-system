@@ -1,2 +1,2 @@
 # shopping-cart-system
-Python-based Shopping Cart Management System
+Renamed Python file to shopping_cart.py
